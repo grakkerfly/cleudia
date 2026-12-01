@@ -2,7 +2,7 @@
 // EDIT YOUR SOCIAL LINKS HERE. Every button and account label updates automatically.
 const SITE_LINKS = {
   twitter: 'https://x.com/solcleudia',
-  pumpfun: 'https://pump.fun'
+  pumpfun: 'https://pump.fun/coin/DmNpx2GdP6GyWHPNgTuogeERLKvomVjK8s2GUXYhpump'
 };
 
 function updateSocialLinks(links = SITE_LINKS) {
